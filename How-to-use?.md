@@ -130,16 +130,14 @@ This document provides an overview of the query string parameters available for 
 
 ### Sample Images
 
-To demonstrate the various parameters in action, you can use the following sample images:
+**Sample Image 1**:
+   - <a href="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample1.jpg" target="_blank"><img src="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample1.jpg" width="200"></a>
 
-1. **Sample Image 1**:
-   - URL: [Sample 1](https://utility-server-public.s3.ap-south-1.amazonaws.com/sample1.jpg)
-   
-2. **Sample Image 2**:
-   - URL: [Sample 2](https://utility-server-public.s3.ap-south-1.amazonaws.com/sample2.jpg)
-   
-3. **Sample Image 3**:
-   - URL: [Sample 3](https://utility-server-public.s3.ap-south-1.amazonaws.com/sample3.jpg)
-   
-4. **Sample Image 4**:
-   - URL: [Sample 4](https://utility-server-public.s3.ap-south-1.amazonaws.com/sample4.jpg)
+**Sample Image 2**:
+   - <a href="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample2.jpeg" target="_blank"><img src="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample2.jpeg" width="200"></a>
+
+**Sample Image 3**:
+   - <a href="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample3.jpg" target="_blank"><img src="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample3.jpg" width="200"></a>
+
+**Sample Image 4**:
+   - <a href="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample4.png" target="_blank"><img src="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample4.png" width="200"></a>
