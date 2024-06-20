@@ -141,3 +141,6 @@ This document provides an overview of the query string parameters available for 
 
 **Sample Image 4**:
    - <a href="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample4.png" target="_blank"><img src="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample4.png" width="200"></a>
+
+**Watermark Sample Image**:
+   - <a href="https://utility-server-public.s3.ap-south-1.amazonaws.com/watermark.png" target="_blank"><img src="https://utility-server-public.s3.ap-south-1.amazonaws.com/watermark.png"></a>
