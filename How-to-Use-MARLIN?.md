@@ -131,16 +131,16 @@ This document provides an overview of the query string parameters available for 
 ### Sample Images
 
 **Sample Image 1**:
-   - <a href="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample1.jpg" target="_blank"><img src="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample1.jpg" width="400"></a>
+   - <a href="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample1.jpg" target="_blank"><img src="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample1.jpg" width="500"></a>
 
 **Sample Image 2**:
-   - <a href="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample2.jpeg" target="_blank"><img src="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample2.jpeg" width="400"></a>
+   - <a href="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample2.jpeg" target="_blank"><img src="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample2.jpeg" width="500"></a>
 
 **Sample Image 3**:
-   - <a href="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample3.jpg" target="_blank"><img src="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample3.jpg" width="400"></a>
+   - <a href="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample3.jpg" target="_blank"><img src="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample3.jpg" width="500"></a>
 
 **Sample Image 4**:
-   - <a href="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample4.png" target="_blank"><img src="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample4.png" width="400"></a>
+   - <a href="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample4.png" target="_blank"><img src="https://utility-server-public.s3.ap-south-1.amazonaws.com/sample4.png" width="500"></a>
 
 **Watermark Sample Image**:
    - <a href="https://utility-server-public.s3.ap-south-1.amazonaws.com/watermark.png" target="_blank"><img src="https://utility-server-public.s3.ap-south-1.amazonaws.com/watermark.png"></a>
