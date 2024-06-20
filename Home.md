@@ -36,13 +36,6 @@ Welcome to MERLIN, the advanced image optimization engine and CDN provider by Ut
 - **Image Quality Control**: Fine-tune the quality of your images manually to meet your exact standards.
 - **Manual Parameter Control**: Gain full control over all optimization parameters for customized results.
 
-## Video Publishing and Streaming
-
-- **Faster Video Publishing**: Use our intuitive CMS to publish videos quickly with no upload queues or wait times, providing instant playback URLs.
-- **Organized Video Management**: Categorize your videos by courses, playlists, or campaigns for easy access and management.
-- **Effortless Updates**: Update thumbnails, subtitles, and SEO details in seconds.
-- **Global Streaming**: Stream your content seamlessly across devices with our Multi-CDN setup and enjoy a 99.95% uptime guarantee.
-
 ## Advanced Image Optimization
 
 - **Automatic Image Optimization**: Automatically optimize images with maximum compression without losing visual quality.
