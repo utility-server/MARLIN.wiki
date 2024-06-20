@@ -115,17 +115,17 @@ This document provides an overview of the query string parameters available for 
 
 1. **URL with multiple parameters**:
    ``` 
-   https://marlin.utility-server.com/https://utility-server-public.s3.ap-south-1.amazonaws.com/sample1.jpg?highlights=-20&bgColor=green&onCanvas=true&canvasBlur=30&height=800&fit=fill&canvasZoom=1&canvasBorder=10&padding=10&rotate=90&watermarkUrl=https://www.thesouledstore.com/static/img/300x157-twitter.png
+   https://marlin.services.utility-server.com/https://utility-server-public.s3.ap-south-1.amazonaws.com/sample1.jpg?highlights=-20&bgColor=green&onCanvas=true&canvasBlur=30&height=800&fit=fill&canvasZoom=1&canvasBorder=10&padding=10&rotate=90&watermarkUrl=https://www.thesouledstore.com/static/img/300x157-twitter.png
    ```
 
 2. **URL with basic parameters**:
    ```
-   https://marlin.utility-server.com/https://utility-server-public.s3.ap-south-1.amazonaws.com/sample1.jpg?height=500&width=500&bgColor=pink&fit=outside
+   https://marlin.services.utility-server.com/https://utility-server-public.s3.ap-south-1.amazonaws.com/sample1.jpg?height=500&width=500&bgColor=pink&fit=outside
    ```
 
 3. **URL with watermark**:
    ```
-   https://marlin.utility-server.com/https://utility-server-public.s3.ap-south-1.amazonaws.com/sample1.jpg?watermarkUrl=https://utility-server-public.s3.ap-south-1.amazonaws.com/watermark.png
+   https://marlin.services.utility-server.com/https://utility-server-public.s3.ap-south-1.amazonaws.com/sample1.jpg?watermarkUrl=https://utility-server-public.s3.ap-south-1.amazonaws.com/watermark.png
    ```
 
 ### Sample Images
