@@ -146,7 +146,7 @@ This document provides an overview of the query string parameters available for 
    - <a href="https://utility-server-public.s3.ap-south-1.amazonaws.com/watermark.png" target="_blank"><img src="https://utility-server-public.s3.ap-south-1.amazonaws.com/watermark.png"></a>
 
 **Example of using a complex query**:
-<a href="https://dev-marlin.services.utility-server.com/utilsvrmarlin/sample1.jpg?bgColor=green&onCanvas=true&canvasBlur=10&width=2500&height=900&fit=fill&canvasZoom=2.5&canvasBorder=10&padding=10&rotate=0&watermarkUrl=https://utility-server-public.s3.ap-south-1.amazonaws.com/watermark.png" target="_blank">
-<img src="https://dev-marlin.services.utility-server.com/utilsvrmarlin/sample1.jpg?bgColor=green&onCanvas=true&canvasBlur=10&width=2500&height=900&fit=fill&canvasZoom=2.5&canvasBorder=10&padding=10&rotate=0&watermarkUrl=https://utility-server-public.s3.ap-south-1.amazonaws.com/watermark.png">
-https://dev-marlin.services.utility-server.com/utilsvrmarlin/sample1.jpg?bgColor=green&onCanvas=true&canvasBlur=10&width=2500&height=900&fit=fill&canvasZoom=2.5&canvasBorder=10&padding=10&rotate=0&watermarkUrl=https://utility-server-public.s3.ap-south-1.amazonaws.com/watermark.png
+<a href="https://marlin.services.utility-server.com/utilsvrmarlin/sample1.jpg?bgColor=green&onCanvas=true&canvasBlur=10&width=2500&height=900&fit=fill&canvasZoom=2.5&canvasBorder=10&padding=10&rotate=0&watermarkUrl=https://utility-server-public.s3.ap-south-1.amazonaws.com/watermark.png" target="_blank">
+<img src="https://marlin.services.utility-server.com/utilsvrmarlin/sample1.jpg?bgColor=green&onCanvas=true&canvasBlur=10&width=2500&height=900&fit=fill&canvasZoom=2.5&canvasBorder=10&padding=10&rotate=0&watermarkUrl=https://utility-server-public.s3.ap-south-1.amazonaws.com/watermark.png">
+https://marlin.services.utility-server.com/utilsvrmarlin/sample1.jpg?bgColor=green&onCanvas=true&canvasBlur=10&width=2500&height=900&fit=fill&canvasZoom=2.5&canvasBorder=10&padding=10&rotate=0&watermarkUrl=https://utility-server-public.s3.ap-south-1.amazonaws.com/watermark.png
 </a>
