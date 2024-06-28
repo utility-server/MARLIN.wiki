@@ -114,9 +114,9 @@ This document provides an overview of the query string parameters available for 
 ### Example URLs with Parameters
 
 1. **URL with multiple parameters**:
-<a href="https://marlin.services.utility-server.com/utilsvrmarlin/sample2.jpeg?maxheight=800&maxwidth=800&rotate=90&watermarkUrl=https://utility-server-public.s3.ap-south-1.amazonaws.com/watermark.png" target="_blank">
-<img src="https://marlin.services.utility-server.com/utilsvrmarlin/sample2.jpeg?maxheight=800&maxwidth=800&rotate=90&watermarkUrl=https://utility-server-public.s3.ap-south-1.amazonaws.com/watermark.png" /><br />
-   https://marlin.services.utility-server.com/utilsvrmarlin/sample2.jpeg?maxheight=800&maxwidth=800&rotate=90&watermarkUrl=https://utility-server-public.s3.ap-south-1.amazonaws.com/watermark.png
+<a href="https://marlin.services.utility-server.com/utilsvrmarlin/sample2.jpeg?maxheight=400&maxwidth=400&rotate=90&watermarkUrl=https://utility-server-public.s3.ap-south-1.amazonaws.com/watermark.png" target="_blank">
+<img src="https://marlin.services.utility-server.com/utilsvrmarlin/sample2.jpeg?maxheight=400&maxwidth=400&rotate=90&watermarkUrl=https://utility-server-public.s3.ap-south-1.amazonaws.com/watermark.png" /><br />
+   https://marlin.services.utility-server.com/utilsvrmarlin/sample2.jpeg?maxheight=400&maxwidth=400&rotate=90&watermarkUrl=https://utility-server-public.s3.ap-south-1.amazonaws.com/watermark.png
 </a>
 
 2. **URL with basic parameters**:
