@@ -2,11 +2,11 @@
 
 # MERLIN (Asset Management and Optimization module by Utility Server)
 
-_**MERLIN:** Your Ultimate Image and Video Optimization Wizard, Ensuring Lightning-Fast Delivery and Flawless Quality Across All Devices!_
+_**MERLIN:** Your Ultimate Image Optimization Wizard, Ensuring Lightning-Fast Delivery and Flawless Quality Across All Devices!_
 
 ***
 
-> Imagine a world where your images and videos load instantly, maintaining their quality while enhancing user experience and search engine rankings. That's the magic of MERLIN. With MERLIN, you can effortlessly optimize media assets, reduce CDN costs, and improve your website's performance across all devices. Embrace a future where every visual element on your site is perfectly optimized, driving engagement and satisfaction.
+> Imagine a world where your images load instantly, maintaining their quality while enhancing user experience and search engine rankings. That's the magic of MERLIN. With MERLIN, you can effortlessly optimize media assets, reduce CDN costs, and improve your website's performance across all devices. Embrace a future where every visual element on your site is perfectly optimized, driving engagement and satisfaction.
 >
 > MERLIN empowers your servers to deliver exceptional user experiences while it handles media optimization with unparalleled efficiency.
 >
