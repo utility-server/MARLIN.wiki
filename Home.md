@@ -1,6 +1,6 @@
 ![MERLINby Utility Server](https://utility-server-public.s3.ap-south-1.amazonaws.com/logo-MERLIN.png)
 
-# MERLIN (Asset Management and Optimization module by Utility Server)
+# MERLIN (Image Processing and Optimization module by Utility Server)
 
 _**MERLIN:** Your Ultimate Image Optimization Wizard, Ensuring Lightning-Fast Delivery and Flawless Quality Across All Devices!_
 
