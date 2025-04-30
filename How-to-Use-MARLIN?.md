@@ -4,6 +4,11 @@ This document provides an overview of the query string parameters available for 
 
 #### Query String Parameters
 
+All available parameters are width, height, fit, format, quality, dpr, screenWidth, filter, light, color, brightness, contrast,
+            sharpness, depth, gamma, blur, rotate, flip, flop, normalize, median, aiEnhance,
+            red, green, blue, highlights, shadows, maxHeight, maxWidth, onCanvas, canvasBorder, padding, bgColor, 
+            canvasBlur, canvasZoom, watermarkUrl, and level
+
 1. **width**: Specifies the width of the image.
    - **Example**: `width=500`
 
