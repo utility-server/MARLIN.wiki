@@ -116,6 +116,17 @@ All available parameters are width, height, fit, format, quality, dpr, screenWid
 35. **watermarkUrl**: Adds a watermark to the image.
     - **Example**: `watermarkUrl=https://www.example.com/watermark.png`
 
+
+### Sending Query String Parameters to the Source
+
+To pass query string parameters to the origin/source, prefix them with `sqs-`. For example, if you want to send a version parameter to the origin, use `sqs-ver=1.2`. This will be converted to `ver=1.2` when making the request to the source.
+
+**Example:**
+Requesting
+`https://mydomain.com/image/mytestimage.jpg?sqs-ver=1.2`
+will result in a source query:
+`ver=1.2` being sent to the origin.
+
 ### Example URLs with Parameters
 
 1. **URL with multiple parameters**:
